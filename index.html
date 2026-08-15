@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="app">
+    <section class="scene intro active" id="intro">
+      <p class="tiny-copy">a little wishing for you</p>
+
+      <button class="heart-button" id="heartButton" aria-label="Start birthday animation">
+        <span class="heart"></span>
+        <span class="pulse pulse-1"></span>
+        <span class="pulse pulse-2"></span>
+        <span class="sparkles" id="introSparkles"></span>
+      </button>
+
+      <p class="click-text">CLICK &amp; HOLD</p>
+
+      <div class="corner-doodle" aria-hidden="true">
+        <span class="line one"></span>
+        <span class="line two"></span>
+        <span class="dot d1"></span>
+        <span class="dot d2"></span>
+      </div>
+    </section>
+
+    <section class="scene title-scene" id="titleScene">
+      <div class="top-caption">make a wish...</div>
+      <div class="pink-panel">
+        <h1>Happy<br>Birthday</h1>
+        <p>to someone worth celebrating</p>
+      </div>
+    </section>
+
+    <section class="scene finale" id="finale">
+      <div class="soft-glow glow-a"></div>
+      <div class="soft-glow glow-b"></div>
+
+      <div id="petals" class="petals" aria-hidden="true"></div>
+
+      <div class="birthday-copy">
+        <p class="small">make a wish, make it count</p>
+        <h2>Happy Birthday</h2>
+        <p class="message">Wishing you a year that blooms with happiness.</p>
+      </div>
+
+      <div class="tree-wrap" aria-hidden="true">
+        <svg class="tree" viewBox="0 0 520 760" role="img">
+          <g class="branches">
+            <path class="trunk" d="M268 746 C267 660 270 575 270 500 C270 430 274 356 267 300"/>
+            <path class="branch b1" d="M268 420 C226 365 194 324 164 266"/>
+            <path class="branch b2" d="M268 388 C302 330 333 288 369 231"/>
+            <path class="branch b3" d="M250 361 C213 314 214 259 227 210"/>
+            <path class="branch b4" d="M286 347 C318 302 320 245 311 203"/>
+            <path class="branch b5" d="M215 319 C179 291 150 257 142 214"/>
+            <path class="branch b6" d="M323 305 C355 282 386 251 401 208"/>
+            <path class="twig t1" d="M184 288 C163 263 145 250 120 240"/>
+            <path class="twig t2" d="M355 268 C378 250 397 239 420 235"/>
+            <path class="twig t3" d="M228 252 C205 231 192 213 188 190"/>
+            <path class="twig t4" d="M312 245 C336 222 348 204 352 180"/>
+          </g>
+          <g id="balloonGroup"></g>
+        </svg>
+      </div>
+
+      <button class="replay" id="replay">Replay</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
